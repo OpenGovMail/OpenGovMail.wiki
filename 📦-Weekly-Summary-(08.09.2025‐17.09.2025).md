@@ -9,7 +9,6 @@
 - Configured **TLS communication** between **Thunder** and **Silver**.
 - Enable POP3 Access While Keeping a Copy of Emails on the Server
 - Enable Adding Virtual Users Without Rebuilding Postfix Container
-- Outlook supports IMAP
 
 ---
 
