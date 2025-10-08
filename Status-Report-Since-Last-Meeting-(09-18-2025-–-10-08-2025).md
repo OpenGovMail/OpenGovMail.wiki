@@ -7,9 +7,19 @@
 <hr>
 <h2>✅ Completed</h2>
 <ul>
-<li><strong>[Task Name]</strong> – [Brief description] <em>(Completed: MM/DD)</em></li>
-<li><strong>[Task Name]</strong> – [Brief description] <em>(Completed: MM/DD)</em></li>
-<li><strong>[Task Name]</strong> – [Brief description] <em>(Completed: MM/DD)</em></li>
+<li>
+  <strong>
+    <a href="https://github.com/LSFLK/silver/issues/82">Create IMAP server with basic mechanisms</a>
+  </strong> 
+  – Develop a custom IMAP server in Go to enable reading emails from an SQLite database, as Dovecot does not support this integration.
+</li>
+<li>
+  <strong>
+    <a href="https://github.com/LSFLK/silver/issues/90">Seperate the capabilities of IMAP into different files</a>
+  </strong> 
+  – Refactor the Go-IMAP server by separating capabilities into different files to improve readability, maintainability, and ease of debugging.
+</li>
+
 </ul>
 <hr>
 <h2>🚧 In Progress</h2>
