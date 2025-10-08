@@ -7,7 +7,7 @@
 <hr>
 
 <h2>Summary</h2>
-<p>Our primary goal was to migrate saved emails into an SQLite database and have them accessed directly by the Mail Delivery Agent (MDA), since Dovecot does not support SQLite integration for reading emails and we needed greater control over email content such as attachments. To achieve this, we successfully developed a custom Go-based MDA from scratch. The next step was to streamline the process by separating init.sh into three scripts: setup.sh, start-silver.sh, and stop-silver.sh. The new workflow is: clone the repository, fill in silver.yaml, run setup.sh to generate all necessary files, use start-silver.sh to start containers, and stop-silver.sh to stop them.</p>
+<p>Our primary goal was to migrate saved emails into an SQLite database and have them accessed directly by the Mail Delivery Agent (MDA), since Dovecot does not support SQLite integration for reading emails and we needed greater control over email content such as attachments. To achieve this, we successfully developed a custom Go-based MDA from scratch. Separated configs into silver-config with data, gen, and static folders for cleaner config management, and improved scripts (no builds) </p>
 <p>In addition, we have implemented all core IMAP commands in the Go-IMAP server and written dedicated tests for each command, enabling modular testing and verification. We also plan to restructure the project into a more standard format for better maintainability and scalability.</p>
 <hr>
 
@@ -59,7 +59,9 @@ For reference, the current repository is available at: <a href="https://github.c
 </body>
 </html>
 
-## Improvement of current design of silver services.
+<br/>
+
+# Improvement of current design of silver services.
 
 ### config changes 
 
