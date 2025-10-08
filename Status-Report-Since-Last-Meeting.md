@@ -3,7 +3,7 @@
 <body>
 <h1>Progress Update – Silver</h1>
 <p><strong>Date:</strong> 10/08/2025<br>
-<strong>Prepared by:</strong> H.W.K.Aravinda and Maneesha Walisundara</p>
+<strong>Prepared by:</strong> H.W.K.Aravinda and Maneesha Walisundera</p>
 <hr>
 
 <h2>Summary</h2>
@@ -58,3 +58,36 @@
 For reference, the current repository is available at: <a href="https://github.com/Aravinda-HWK/silver-mda">Silver-MDA</a></p>
 </body>
 </html>
+
+## Improvement of current design of silver services.
+
+### config changes 
+
+Have separated config from all services.
+We now have a folder called silver-config
+
+```
+├── silver-config
+│   ├── data
+│   ├── gen
+│   └── static
+```
+
+- data will contain the letsencrypt certs and dkim keys.
+- gen is for config files that differ from deployment to deployment. (anything in silver.yaml that changes behavior of services)
+- static is for config files that don't change across deployments. 
+
+The reasoning for splitting gen and static is we maintain a single source of truth for defaults, while gen can be regenerated, overridden, deleted as needed for each environment. 
+
+Open to improvements here, most likely will evolve with silver.yaml.
+
+Now the user interaction is clone repo -> fill silver.yaml  -> setup.sh (generates all `gen` files) -> start-silver.sh, stop-silver.sh.
+
+Will update docs once task is complete.
+
+## Improvements/Fixes
+
+- Switch to the official images instead of custom ones where possible.
+- Fix clamav bug that throttles cpu.
+- Start using services in k8's 
+
