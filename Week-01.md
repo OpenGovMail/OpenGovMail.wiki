@@ -1,4 +1,4 @@
-# Week 42 (Oct 13 – 19, 2025)
+# Week 01 (Oct 13 – 19, 2025)
 
 ## Silver Mail System 📨
 
