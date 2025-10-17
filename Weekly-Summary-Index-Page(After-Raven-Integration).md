@@ -1,1 +1,1 @@
-Welcome to the silver wiki!
+### [Week 01 (Oct 13 – 19)](Week-01(Oct-13-–-19,-2025))
